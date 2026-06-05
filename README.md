@@ -1,6 +1,7 @@
 <div align="center">
 
-# Golgipay 🧬
+<img width="1403" height="789" alt="image" src="https://github.com/user-attachments/assets/499858b0-4b1d-4f81-b7c8-c431d67ea157" />
+
 
 **A permissionless lending protocol on Solana — borrow SOL against your memecoins and tokenized stocks, entirely inside a Telegram chat.**
 
